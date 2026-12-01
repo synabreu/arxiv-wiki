@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-01](2026-12-01.html) | [A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model](../papers/a-self-hosted-time-budgeted-agent-for-lean-proof-refactoring-with-an-open-weight-model.html) |
+| [2026-12-01](2026-12-01.html) | [Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer](../papers/train-once-transfer-where-better-alignment-does-not-mean-better-probe-transfer.html) |
+| [2026-12-01](2026-12-01.html) | [Seen Is Set in Stone: Do LLM Agents Know When Not to Look?](../papers/seen-is-set-in-stone-do-llm-agents-know-when-not-to-look.html) |
+| [2026-12-01](2026-12-01.html) | [Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models](../papers/perception-before-simulation-sketch-based-generation-of-multibody-simulation-code-with-vision-language-models.html) |
+| [2026-12-01](2026-12-01.html) | [Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context](../papers/millie-2-streaming-a-177-billion-parameter-language-model-on-phones-at-million-token-context.html) |
 | [2026-11-28](2026-11-28.html) | [How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches](../papers/how-much-do-coding-agents-over-edit-and-why-an-empirical-study-of-unneeded-edits-in-repository-level-agent-patches.html) |
 | [2026-11-28](2026-11-28.html) | [Model Weights, Airlocks and Sandboxes: A Call for Technical Validation of Re-identification Tests under the EDPB Anonymisation Guidelines](../papers/model-weights-airlocks-and-sandboxes-a-call-for-technical-validation-of-re-identification-tests-under-the-edpb-anonymisation-guidelines.html) |
 | [2026-11-28](2026-11-28.html) | [DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents](../papers/drbench-pro-a-knowledge-centric-benchmark-for-professional-deep-research-agents.html) |
