@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-02](2026-12-02.html) | [OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](../papers/openembed-a-family-of-frontier-multimodal-embedding-models-with-open-data-code-and-weights.html) |
+| [2026-12-02](2026-12-02.html) | [The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice](../papers/the-48-laws-of-llm-power-benchmarking-and-mitigating-machiavellian-agent-advice.html) |
+| [2026-12-02](2026-12-02.html) | [AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training](../papers/autocon-a-multi-agent-system-for-autonomous-clinical-model-post-training.html) |
+| [2026-12-02](2026-12-02.html) | [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](../papers/knowing-where-is-not-enough-evaluating-multimodal-evidence-acquisition-in-search-agents.html) |
+| [2026-12-02](2026-12-02.html) | [Freehand: The Bitter Lesson Comes to Agent Harnesses](../papers/freehand-the-bitter-lesson-comes-to-agent-harnesses.html) |
 | [2026-12-01](2026-12-01.html) | [A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model](../papers/a-self-hosted-time-budgeted-agent-for-lean-proof-refactoring-with-an-open-weight-model.html) |
 | [2026-12-01](2026-12-01.html) | [Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer](../papers/train-once-transfer-where-better-alignment-does-not-mean-better-probe-transfer.html) |
 | [2026-12-01](2026-12-01.html) | [Seen Is Set in Stone: Do LLM Agents Know When Not to Look?](../papers/seen-is-set-in-stone-do-llm-agents-know-when-not-to-look.html) |
