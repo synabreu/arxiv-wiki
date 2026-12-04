@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-04](2026-12-04.html) | [Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs](../papers/cost-effective-maintenance-of-requirements-test-alignment-via-quantized-llms.html) |
+| [2026-12-04](2026-12-04.html) | [Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs](../papers/take-it-with-a-grain-of-salt-when-watermarking-undermines-uncertainty-quantification-for-llms.html) |
+| [2026-12-04](2026-12-04.html) | [Agentic Geometric Perception](../papers/agentic-geometric-perception.html) |
+| [2026-12-04](2026-12-04.html) | [FireAnt: Efficient on-device agentic phone control](../papers/fireant-efficient-on-device-agentic-phone-control.html) |
+| [2026-12-04](2026-12-04.html) | [PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers](../papers/plaideval-a-prompt-level-axis-controlled-instruction-dataset-for-instruction-following-with-uniform-evaluation-verifiers.html) |
 | [2026-12-02](2026-12-02.html) | [OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](../papers/openembed-a-family-of-frontier-multimodal-embedding-models-with-open-data-code-and-weights.html) |
 | [2026-12-02](2026-12-02.html) | [The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice](../papers/the-48-laws-of-llm-power-benchmarking-and-mitigating-machiavellian-agent-advice.html) |
 | [2026-12-02](2026-12-02.html) | [AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training](../papers/autocon-a-multi-agent-system-for-autonomous-clinical-model-post-training.html) |
