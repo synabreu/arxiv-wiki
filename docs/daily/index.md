@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-05](2026-12-05.html) | [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](../papers/training-expressive-video-diffusion-world-models-from-scratch-in-under-50-gpu-hours.html) |
+| [2026-12-05](2026-12-05.html) | [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](../papers/liteca-memory-efficient-feature-caching-for-diffusion-acceleration.html) |
+| [2026-12-05](2026-12-05.html) | [QAPT: Question-Aware Path Tracing for Vision-Language Models](../papers/qapt-question-aware-path-tracing-for-vision-language-models.html) |
+| [2026-12-05](2026-12-05.html) | [GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations](../papers/glimpsebc-learning-saccadic-visual-policies-from-global-view-demonstrations.html) |
+| [2026-12-05](2026-12-05.html) | [Not Every Token Deserves Softmax](../papers/not-every-token-deserves-softmax.html) |
 | [2026-12-04](2026-12-04.html) | [Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs](../papers/cost-effective-maintenance-of-requirements-test-alignment-via-quantized-llms.html) |
 | [2026-12-04](2026-12-04.html) | [Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs](../papers/take-it-with-a-grain-of-salt-when-watermarking-undermines-uncertainty-quantification-for-llms.html) |
 | [2026-12-04](2026-12-04.html) | [Agentic Geometric Perception](../papers/agentic-geometric-perception.html) |
