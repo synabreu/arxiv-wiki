@@ -1,4 +1,4 @@
-# 2026-12-06 arXiv AI 논문
+# 2026-12-07 arXiv AI 논문
 
 > 오늘 새로 선별된 논문 목록이다. 제목을 누르면 상세 요약 페이지로 이동한다.
 
@@ -6,8 +6,8 @@
 
 ## 오늘의 목록
 
-- [SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning](papers/suga-surgical-gradient-alignment-for-multi-task-robot-learning.html)
-- [DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator](papers/ddmd-v-distilling-uniform-discrete-diffusion-models-into-a-one-step-video-generator.html)
-- [Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations](papers/compose-orchestrating-coding-agents-for-large-scale-multi-repository-code-migrations.html)
-- [What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages](papers/what-extra-euler-steps-reveal-about-residual-networks-feature-dynamics-in-weight-tied-and-untied-stages.html)
-- [ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation](papers/controlearth-controllable-ultra-high-resolution-image-generation-for-earth-observation.html)
+- [Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X](papers/evaluating-ai-large-language-models-for-multimodal-sentiment-analysis-a-brief-inter-rater-reliability-study-of-political-expressions-in-x.html)
+- [Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts](papers/archaeo-ner-greek-a-dataset-and-benchmark-for-entity-extraction-in-archaeological-texts.html)
+- [CENT$: Cost-Efficient Token Serving at Scale](papers/cent-cost-efficient-token-serving-at-scale.html)
+- [No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents](papers/no-silver-bullets-for-top-ranked-arc-agi-2-3-agents.html)
+- [UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization](papers/underpar-a-budget-capped-llm-agent-harness-for-lean-proof-optimization.html)
