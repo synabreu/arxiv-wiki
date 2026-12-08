@@ -1,0 +1,76 @@
+# Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders
+
+- **게시일:** 2026-12-08
+- **arXiv:** [2612.11630v1](http://arxiv.org/abs/2612.11630v1) · [PDF](https://arxiv.org/pdf/2612.11630v1)
+- **저자:** Kazi Mahathir Rahman, Kazi Yeasir Arafat
+- **분야:** cs.LG, quant-ph
+- **선정 점수:** 4.91
+- **선정 이유:** 최근성 1.2, 인용 영향 0.0 (인용 0회), 저자 영향 0.0 (최고 h-index 0), AI 주제 적합성 1.8, 개발자 관심 0.2, 학술 신호 0.3, 오픈 웨이트·주요 연구조직 신호 1.4
+
+[← 2026-12-08 목록으로 돌아가기](../daily/2026-12-08.html)
+
+<!-- paper-visuals:start -->
+## 주요 Figure
+
+> 원문 PDF에서 실제 Figure 캡션과 그림 영역이 함께 확인된 자료만 자동 추출했다.
+
+![Figure 1: Exact number of failing sets of at most two faults of Lange et al.’s GNN (the code requires 0). Released](../assets/papers/certified-training-removes-low-weight-failures-of-neural-quantum-error-correction-decoders/figure-1.jpg)
+
+*Figure · 원문 PDF 3쪽 · Figure 1: Exact number of failing sets of at most two faults of Lange et al.’s GNN (the code requires 0). Released*
+
+![Figure 2: Overview. Left: an exact check of every fault pair finds the pairs that fool a neural decoder, and an annealing](../assets/papers/certified-training-removes-low-weight-failures-of-neural-quantum-error-correction-decoders/figure-2.jpg)
+
+*Figure · 원문 PDF 4쪽 · Figure 2: Overview. Left: an exact check of every fault pair finds the pairs that fool a neural decoder, and an annealing*
+
+![Figure 3: One of the 27 fault pairs that fool Lange’s GNN at d = 5 (faults 66 and 82), shown in rounds 0 and 1. Fault A](../assets/papers/certified-training-removes-low-weight-failures-of-neural-quantum-error-correction-decoders/figure-3.jpg)
+
+*Figure · 원문 PDF 17쪽 · Figure 3: One of the 27 fault pairs that fool Lange’s GNN at d = 5 (faults 66 and 82), shown in rounds 0 and 1. Fault A*
+
+<!-- paper-visuals:end -->
+
+## 한 문장 요약
+
+서킷 수준의 결함 모델에서 모든 1·2-결함 집합을 완전 열거해 신경망 기반 양자 오류 교정 디코더의 낮은 가중치 실패를 정확히 인증하고, 그 실패 목록을 내부 최대화로 사용하는 '인증된 학습(certified training)'과 배포용 룩업 가드로 문제를 제거·완화함.
+
+## 해결하려는 문제
+
+표면부호(surface code)는 거리 d에서 최대 t = ⌊(d−1)/2⌋개의 결함을 반드시 교정한다는 약속을 가진다. 기존 신경망 디코더 평가는 평균 논리 오류율에 의존해 이 최악 사례(모든 ≤t 결함 집합을 올바르게 복원하는지)를 보장하지 못한다. 특히 서킷-수준 노이즈의 detector error model(DEM)에서 하나의 메커니즘(결함)이 여러 검출기(detector)를 뒤집을 수 있으므로, 신경망 디코더가 코드의 거리(효과적 거리 deff)를 훼손하는지, 그리고 그러한 낮은 가중치 실패들이 실제로 저물리오류율 영역(low-p)에서 논리 오류율을 지배하는지를 정확히 판정하고 고치는 방법이 필요하다.
+
+## 핵심 기여
+
+- 서킷-수준 노이즈에서 출판된 신경망 디코더들에 대해 모든 1·2-결함 집합을 완전 열거하는 정확한 페어(pair) 인증서를 최초로 제공하고, 이로부터 효과적 거리(deff)와 실패 스펙트럼을 계산하여 공개된 GNN과 NVIDIA 프리디코더들이 코드가 요구하는 거리를 위반함을 보임 (예: Lange et al. GNN: d=5에서 1.4M 쌍 중 27 실패, d=7에서 18.1M 쌍 중 8 실패; PyMatching on NVIDIA model: d=5에서 588 쌍 실패).
+- 공격(black-box search)들이 실제 실패 목록의 일부만 회수함을 정량화(예: annealing margin 탐색이 d=5 GNN 실패쌍의 81%를 400k 호출로 회수; 다른 재현된 방법들은 최대 14% 수준)하고, 공격으로는 안전을 확증할 수 없음을 보임.
+- 열거된 전체 실패 목록을 내부 최대화(inner maximisation)로 사용하는 인증된 학습(certified training)을 제안·실행하여, Lange GNN을 d=5에서 5/5 시드, d=7에서 3/3 시드(쌍만 인증)로 페어 실패를 완전히 제거하고, NVIDIA 프리디코더도 3/4 실행에서 페어 실패를 제거함. 비교 대조로 단순 미세조정(plain fine-tuning)은 페어 실패를 제거하지 못함.
+- 재학습이 불가능한 경우에 대비한 배포용 룩업 가드(lookup guard)를 제시하고 증명(정리·구성)하여 임의의 디코더에 대해 ≤t 결함을 복구하도록 보장함(예: d=7에서 meet-in-the-middle로 14.65M 엔트리 크기의 테이블로 구현 가능).
+
+## 접근 방법
+
+* 입력으로 Stim으로 생성한 서킷-수준의 detector error model(DEM)을 사용한다(결함 메커니즘을 하나의 fault로 셈).
+* certifier는 모든 크기-w(주로 w=1,2) 결함 집합을 사전-정렬해 배치 단위로 합성된 신드롬을 계산(행렬 H, L을 XOR 조작)하고 디코더(black-box)에 배치 호출해 실패를 정확히 집계한다(완전 열거).
+* 공격은 결함-공간에서의 무작위 샘플링, 어닐링(여러 체인, margin 기반 에너지, Metropolis 수락) 등 블랙박스 탐색을 사용해 실패를 찾는다.
+* 인증된 학습은 (1) 인증서로 모든 실패 쌍을 얻고, (2) 실패 쌍들을 포함한 재학습(실패 데이터 + 원본 노이즈로부터 재생(replay))을 수행하며, (3) 다시 인증서를 돌려 실패가 0이 될 때까지 반복하는 루프이다.
+* 배포가 어려운 경우 가드는 모든 ≤t 결함으로부터 생성 가능한 신드롬들에 대해 룩업 테이블로 정답을 반환하고 그 외 신드롬에서만 신경망을 호출하는 방식으로 deff ≥ t+1을 보장한다.
+* 성능/오류율 평가는 열거된 실패로부터 얻은 조건부 실패율 ϕw와 포아송(또는 포아송-이항) 근사를 이용해 논리 오류율 LER(p)를 낮은 p에서 분석하고, 직접 샘플링(스트라티파이드)으로 교차점(crossover)과 신뢰구간을 계산한다.
+
+## 주요 결과
+
+- Lange et al. GNN: d=5에서 모든 페어(1.405,326 ≈ 1.4M)를 열거해 27개의 실패 쌍 발견; d=7에서 18,107,253 ≈ 18.1M 쌍 중 8개 실패 발견(즉 deff=2로 코드가 요구하는 t+1보다 낮음).
+- NVIDIA pipeline (PyMatching / pre-decoders): PyMatching 자체가 d=5에서 588 페어 실패(가중치 때문), NVIDIA의 pre-decoders(Fast/Accurate)는 d=5에서 각각 450 및 281 등 수백 건의 페어 실패를 보임(릴리스 fp16 설정 기준).
+- 열거 비용: 페어 열거 호출 수는 d=5에서 ≈1.4×10^6, d=7에서 ≈1.81×10^7; GNN 페어 체크 시간: d=5 약 198초, d=7 약 2,709초(≈45분) (실험 환경: 단일 랩탑, 4GB GPU 제한에 맞춘 배치).
+- 공격 회수율: 어닐링(annealing margin) 탐색이 d=5 GNN의 실패 페어 중 81%를 400k 호출로 회수; 랜덤 탐색은 약 20%; 재현한 relaxation, policy-gradient, cross-entropy 스타일 탐색은 최대 14% 회수에 그침(여러 시드·예산으로 평가).
+- 인증된 학습 성과: Lange GNN을 d=5에서 5/5 시드가 각기 2–4 라운드 내에 모든 페어 실패(27→0)를 제거; d=7에서 3/3 시드가 1–3 라운드 내에 페어 실패(8→0)를 제거(단, d=7의 삼중 결함(triples)은 열거 불가로 인증 대상 아님). NVIDIA 프리디코더는 4회 실행 중 3회에서 페어 실패 제거(단 일부 경우 보류된(held-out) 실패가 2.0–5.5% 증가함). Plain fine-tuning은 완료된 모든 시드에서 30개 이상의 실패 페어를 남김(0/4 제거). 공격 중단 기반 학습은 일부 시드에서 여전히 실패를 배포할 수 있음(2/5 시드). 통계: 공격중단 vs 인증중단 비교에서 Fisher exact p=0.44(5시드), plain vs certified에 대해서는 표에 Fisher p=0.008 언급(대조문맥 참조).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+
+## 한계
+
+- 저자가 명시한 한계: 인증서는 사용한 결함 모델(DEM)과 디코더가 결정적이라는 두 가정에 의존한다. 즉, 모델에 없는 결함 유형(예: 누설, 상호간섭(crosstalk)으로 생성되는 추가 메커니즘)에서는 보장이 적용되지 않는다. d=7에서는 페어(2-결함)만 완전 열거·인증 가능했고 삼중 결함(triples)은 열거 불가능해 인증 대상에서 제외되어 '저중량(low-weight)' 검증이 페어로 제한됨(따라서 deff ≥3까지만 보장됨). 룩업 가드는 모델 불일치(예: 미모델링된 크로스토크) 하에서는 보증을 잃지만 실험적으로는 평균 정확도에 큰 영향은 없었음.
+- 실험·방법에서 드러나는 제약(본문 근거로 합리적 확인 가능): 페어 이상의 무게로 열거 비용이 급격히 증가(예: d=7 삼중열거는 ≈3.6×10^10 집합으로 비실용적). 인증된 학습은 각 라운드마다 전 페어(예: d=7에서 18.1M)를 열거하므로 계산 비용·시간이 크고(하지만 저자 실험환경에서 수십분~몇시간 수준으로 실행 가능함), 인증은 열거 가능한 위협모델에만 직접 적용 가능함.
+
+## 개발자 관점
+
+- 출시된 신경망 디코더는 배포 전에 적어도 ≤t 결함 수준에서 완전 인증(certify)을 돌려서 효과적 거리(deff)가 코드가 요구하는 값과 일치하는지 확인하라(가능하면 1·2-결함을 완전 열거).
+- 열거 가능한 저중량 위협모델에서는 공격 기반 방어보다 인증중단(certificate-stopped) 방식의 인증된 학습을 사용하라: 공격이 더 이상 실패를 못찾는다고 학습을 중단하면 보이지 않는 실패가 남을 수 있다(논문에서 같은 예산으로 공격중단 학습은 일부 시드에서 실패를 남김).
+- 재학습이 불가능하거나 빠른 배포가 필요하면 룩업 가드(lookup guard)를 도입해 ≤t 결함 신드롬에 대해 미리 계산된 정답을 반환하도록 하라(예: d=7에서 meet-in-the-middle로 약 14.65M 엔트리 테이블로 실현 가능). 가드는 디코더의 평균 성능을 거의 변화시키지 않으면서 안전성 보장을 제공함.
+- 공격 평가 시에는 '찾은 실패 수'가 아니라 '완전 실패 목록에 대한 회수율(recall)'으로 측정하라. 작은 이산 위협 모델은 공격·검증·강인성 학습의 벤치마크로 유용하다(정답 목록을 기준으로 공격의 회수율을 계산 가능).
+- 재현·배포 관점: 전체 페어 열거·인증은 배치당 대규모 합성 신드롬 생성과 많은 전방추론을 요구하므로(예: d=7 페어 열거 ≈18.1M 호출, 실험에서 약 45분 소요) GPU 메모리·배치 크기·체크포인트 전략을 설계하라. 또한 DEM의 구성(메커니즘 분해 여부, 가중치 산정에서의 p 선택)이 결과에 영향주므로 릴리스된 디코더에 대해 동일한 DEM로 검증해야 한다.
+
+**근거 범위:** 이 분석은 사용자 제공 논문 PDF 본문(본문 및 부록에 포함된 표·수치·실험 설명)을 직접 기반으로 작성되었음. 본문에서 명시된 수치(예: 실패 쌍 수, 열거 호출 수, 공격 회수율, 시간 측정, 가드 엔트리 수, 직접 시뮬레이션 결과와 신뢰구간)는 PDF에 기재된 값을 그대로 인용했다. 다만 논문 외부의 추가 재현실험 결과나 저자가 별도 표기하지 않은 내부 구현 세부(예: 하드웨어별 실행 최적화) 등은 포함하지 않았다. 일부 통계적 비교(p값 등)는 본문 문맥에 따라 기술했으며 본문에 구체적 실험 표기나 부록 스크립트가 있으므로 상세 확인은 원문의 해당 스크립트(저자 제공 GitHub)와 로그를 참조하면 좋다.

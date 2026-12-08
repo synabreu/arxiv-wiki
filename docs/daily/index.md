@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-08](2026-12-08.html) | [MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding](../papers/mednav-navigating-guideline-graphs-for-evidence-grounded-surgical-procedure-coding.html) |
+| [2026-12-08](2026-12-08.html) | [How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies](../papers/how-should-we-scale-visual-generation-at-test-time-depth-breadth-and-hybrid-strategies.html) |
+| [2026-12-08](2026-12-08.html) | [Code Any Shape: Feedforward 3D Program Generation from a Single Image](../papers/code-any-shape-feedforward-3d-program-generation-from-a-single-image.html) |
+| [2026-12-08](2026-12-08.html) | [WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](../papers/worldrender-a-multi-modal-and-multi-fidelity-dataset-for-proxy-conditioned-world-modeling.html) |
+| [2026-12-08](2026-12-08.html) | [Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders](../papers/certified-training-removes-low-weight-failures-of-neural-quantum-error-correction-decoders.html) |
 | [2026-12-07](2026-12-07.html) | [Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X](../papers/evaluating-ai-large-language-models-for-multimodal-sentiment-analysis-a-brief-inter-rater-reliability-study-of-political-expressions-in-x.html) |
 | [2026-12-07](2026-12-07.html) | [Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts](../papers/archaeo-ner-greek-a-dataset-and-benchmark-for-entity-extraction-in-archaeological-texts.html) |
 | [2026-12-07](2026-12-07.html) | [CENT$: Cost-Efficient Token Serving at Scale](../papers/cent-cost-efficient-token-serving-at-scale.html) |
