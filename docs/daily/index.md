@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-09](2026-12-09.html) | [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](../papers/amphionlive-an-open-source-full-duplex-voice-interaction-agent.html) |
+| [2026-12-09](2026-12-09.html) | [Blaze: Portable ML Compilation From Plain Loops for Humans and Agents](../papers/blaze-portable-ml-compilation-from-plain-loops-for-humans-and-agents.html) |
+| [2026-12-09](2026-12-09.html) | [Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](../papers/are-correct-causal-answers-decodable-even-when-model-behavior-is-weak.html) |
+| [2026-12-09](2026-12-09.html) | [dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving](../papers/dllmslice-elastic-sm-partitioning-and-layer-preemptible-refresh-for-diffusion-llm-serving.html) |
+| [2026-12-09](2026-12-09.html) | [GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning](../papers/geocompass-a-camera-aware-geometric-vlm-for-spatial-perception-and-reasoning.html) |
 | [2026-12-08](2026-12-08.html) | [MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding](../papers/mednav-navigating-guideline-graphs-for-evidence-grounded-surgical-procedure-coding.html) |
 | [2026-12-08](2026-12-08.html) | [How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies](../papers/how-should-we-scale-visual-generation-at-test-time-depth-breadth-and-hybrid-strategies.html) |
 | [2026-12-08](2026-12-08.html) | [Code Any Shape: Feedforward 3D Program Generation from a Single Image](../papers/code-any-shape-feedforward-3d-program-generation-from-a-single-image.html) |
