@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-10](2026-12-10.html) | [Coding Agents Can Hide and Restore Facts in Model Weights](../papers/coding-agents-can-hide-and-restore-facts-in-model-weights.html) |
+| [2026-12-10](2026-12-10.html) | [From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail](../papers/from-predicting-to-decidinga-causal-agentic-framework-for-conversational-intervention-analysis-in-retail.html) |
+| [2026-12-10](2026-12-10.html) | [CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](../papers/cleer-text-an-empirical-framework-for-estimating-closed-model-inference-energy-from-pruned-proxies.html) |
+| [2026-12-10](2026-12-10.html) | [Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode](../papers/six-pitfalls-in-measuring-the-cost-of-coding-agents-evidence-from-a-cross-provider-study-of-code-mode.html) |
+| [2026-12-10](2026-12-10.html) | [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](../papers/robot-daily-exam-benchmarking-self-improving-robot-use-agents-in-daily-work.html) |
 | [2026-12-09](2026-12-09.html) | [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](../papers/amphionlive-an-open-source-full-duplex-voice-interaction-agent.html) |
 | [2026-12-09](2026-12-09.html) | [Blaze: Portable ML Compilation From Plain Loops for Humans and Agents](../papers/blaze-portable-ml-compilation-from-plain-loops-for-humans-and-agents.html) |
 | [2026-12-09](2026-12-09.html) | [Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](../papers/are-correct-causal-answers-decodable-even-when-model-behavior-is-weak.html) |
