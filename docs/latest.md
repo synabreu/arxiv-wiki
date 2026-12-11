@@ -1,4 +1,4 @@
-# 2026-12-10 arXiv AI 논문
+# 2026-12-11 arXiv AI 논문
 
 > 오늘 새로 선별된 논문 목록이다. 제목을 누르면 상세 요약 페이지로 이동한다.
 
@@ -6,8 +6,8 @@
 
 ## 오늘의 목록
 
-- [Coding Agents Can Hide and Restore Facts in Model Weights](papers/coding-agents-can-hide-and-restore-facts-in-model-weights.html)
-- [From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail](papers/from-predicting-to-decidinga-causal-agentic-framework-for-conversational-intervention-analysis-in-retail.html)
-- [CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](papers/cleer-text-an-empirical-framework-for-estimating-closed-model-inference-energy-from-pruned-proxies.html)
-- [Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode](papers/six-pitfalls-in-measuring-the-cost-of-coding-agents-evidence-from-a-cross-provider-study-of-code-mode.html)
-- [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](papers/robot-daily-exam-benchmarking-self-improving-robot-use-agents-in-daily-work.html)
+- [FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning](papers/fm-pochi-32b-beyond-open-weights-with-a-fully-open-imo-medalist-llm-to-study-emergent-math-reasoning.html)
+- [AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](papers/agentopt-v02-technical-report-cost-efficient-multi-objective-client-side-optimization-for-llm-agent-systems.html)
+- [Code as Pixels: Language Model Programs for Better Image Diffusion](papers/code-as-pixels-language-model-programs-for-better-image-diffusion.html)
+- [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](papers/mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from-scratch.html)
+- [How AI Agents Refactor, and How We Perceive It](papers/how-ai-agents-refactor-and-how-we-perceive-it.html)

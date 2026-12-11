@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-11](2026-12-11.html) | [FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning](../papers/fm-pochi-32b-beyond-open-weights-with-a-fully-open-imo-medalist-llm-to-study-emergent-math-reasoning.html) |
+| [2026-12-11](2026-12-11.html) | [AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](../papers/agentopt-v02-technical-report-cost-efficient-multi-objective-client-side-optimization-for-llm-agent-systems.html) |
+| [2026-12-11](2026-12-11.html) | [Code as Pixels: Language Model Programs for Better Image Diffusion](../papers/code-as-pixels-language-model-programs-for-better-image-diffusion.html) |
+| [2026-12-11](2026-12-11.html) | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](../papers/mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from-scratch.html) |
+| [2026-12-11](2026-12-11.html) | [How AI Agents Refactor, and How We Perceive It](../papers/how-ai-agents-refactor-and-how-we-perceive-it.html) |
 | [2026-12-10](2026-12-10.html) | [Coding Agents Can Hide and Restore Facts in Model Weights](../papers/coding-agents-can-hide-and-restore-facts-in-model-weights.html) |
 | [2026-12-10](2026-12-10.html) | [From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail](../papers/from-predicting-to-decidinga-causal-agentic-framework-for-conversational-intervention-analysis-in-retail.html) |
 | [2026-12-10](2026-12-10.html) | [CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](../papers/cleer-text-an-empirical-framework-for-estimating-closed-model-inference-energy-from-pruned-proxies.html) |
