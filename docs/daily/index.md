@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-14](2026-12-14.html) | [Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision](../papers/keep-the-receipts-a-justification-ledger-helps-open-llms-approach-frontier-performance-on-dialogue-revision.html) |
+| [2026-12-14](2026-12-14.html) | [HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](../papers/harnesskg-evolving-hypergraph-memory-for-llm-context-engineering.html) |
+| [2026-12-14](2026-12-14.html) | [Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model](../papers/qwen-image-21-a-general-fast-and-strong-open-image-generation-foundation-model.html) |
+| [2026-12-14](2026-12-14.html) | [No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines](../papers/no-more-half-measures-ct-report-generation-needs-location-size-and-better-baselines.html) |
+| [2026-12-14](2026-12-14.html) | [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](../papers/plami-efficient-robot-agents-for-long-horizon-manipulation.html) |
 | [2026-12-11](2026-12-11.html) | [FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning](../papers/fm-pochi-32b-beyond-open-weights-with-a-fully-open-imo-medalist-llm-to-study-emergent-math-reasoning.html) |
 | [2026-12-11](2026-12-11.html) | [AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](../papers/agentopt-v02-technical-report-cost-efficient-multi-objective-client-side-optimization-for-llm-agent-systems.html) |
 | [2026-12-11](2026-12-11.html) | [Code as Pixels: Language Model Programs for Better Image Diffusion](../papers/code-as-pixels-language-model-programs-for-better-image-diffusion.html) |
