@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-17](2026-12-17.html) | [Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity](../papers/rethinking-latent-reasoning-methods-latent-reasoning-llms-have-not-taken-advantage-of-token-continuity.html) |
+| [2026-12-17](2026-12-17.html) | [Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI](../papers/anatomy-in-the-loop-prior-guided-multi-agent-vision-language-reasoning-for-complex-pancreas-and-incidental-cyst-assessment-on-mri.html) |
+| [2026-12-17](2026-12-17.html) | [SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](../papers/scenecompiler-build-less-see-better-for-token-efficient-spatial-reasoning-over-videos.html) |
+| [2026-12-17](2026-12-17.html) | [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](../papers/knowledge-or-memorisation-weight-space-programming-on-post-cutoff-tabular-data.html) |
+| [2026-12-17](2026-12-17.html) | [GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents](../papers/geoverdict-image-geolocalization-as-dynamic-evidential-argumentation-with-vision-language-agents.html) |
 | [2026-12-16](2026-12-16.html) | [Estimating LLM Serving Latency Near and Beyond the Training Data](../papers/estimating-llm-serving-latency-near-and-beyond-the-training-data.html) |
 | [2026-12-16](2026-12-16.html) | [ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models](../papers/argusway-priors-not-arguments-drive-stance-change-in-multi-agent-political-debate-between-large-language-models.html) |
 | [2026-12-16](2026-12-16.html) | [Theta: A Foundation Model of Neural Networks](../papers/theta-a-foundation-model-of-neural-networks.html) |
