@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-19](2026-12-19.html) | [Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation](../papers/expert-reviewed-benchmark-and-domain-specialized-llm-for-subsurface-well-log-interpretation.html) |
+| [2026-12-19](2026-12-19.html) | [EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration](../papers/evidrl-efficient-long-video-reinforcement-learning-through-cross-stage-execution-orchestration.html) |
+| [2026-12-19](2026-12-19.html) | [Entropy-Weighted Window Coverage for Auditing Language Model Watermarks](../papers/entropy-weighted-window-coverage-for-auditing-language-model-watermarks.html) |
+| [2026-12-19](2026-12-19.html) | [Training Thermodynamic Language Models for Code by Semantic Mutational Learning](../papers/training-thermodynamic-language-models-for-code-by-semantic-mutational-learning.html) |
+| [2026-12-19](2026-12-19.html) | [FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation](../papers/frontiercutbench-benchmarking-ai-agents-for-professional-video-editing-and-creation.html) |
 | [2026-12-18](2026-12-18.html) | [TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition](../papers/tick-self-grounding-from-unlabeled-videos-for-open-world-activity-recognition.html) |
 | [2026-12-18](2026-12-18.html) | [Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression](../papers/beyond-static-fidelity-append-observational-distortion-for-kv-cache-compression.html) |
 | [2026-12-18](2026-12-18.html) | [Zero-Shot Document Image Quality Assessment from a Vision-Language Model's Internal States](../papers/zero-shot-document-image-quality-assessment-from-a-vision-language-models-internal-states.html) |
