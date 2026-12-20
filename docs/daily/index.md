@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-20](2026-12-20.html) | [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](../papers/duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-speech-models.html) |
+| [2026-12-20](2026-12-20.html) | [The BESSER method: a Low-Code Workflow for Reliable Agentic Development](../papers/the-besser-method-a-low-code-workflow-for-reliable-agentic-development.html) |
+| [2026-12-20](2026-12-20.html) | [Hybrid Analytic Differentiability for Physics Simulation](../papers/hybrid-analytic-differentiability-for-physics-simulation.html) |
+| [2026-12-20](2026-12-20.html) | [Self-Induced Livelock in LLM Agent Harnesses](../papers/self-induced-livelock-in-llm-agent-harnesses.html) |
+| [2026-12-20](2026-12-20.html) | [CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image](../papers/cloudweaver-generative-3d-cloud-reconstruction-from-a-single-satellite-image.html) |
 | [2026-12-19](2026-12-19.html) | [Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation](../papers/expert-reviewed-benchmark-and-domain-specialized-llm-for-subsurface-well-log-interpretation.html) |
 | [2026-12-19](2026-12-19.html) | [EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration](../papers/evidrl-efficient-long-video-reinforcement-learning-through-cross-stage-execution-orchestration.html) |
 | [2026-12-19](2026-12-19.html) | [Entropy-Weighted Window Coverage for Auditing Language Model Watermarks](../papers/entropy-weighted-window-coverage-for-auditing-language-model-watermarks.html) |
