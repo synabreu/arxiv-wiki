@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-22](2026-12-22.html) | [RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone](../papers/rapid-extreme-kv-cache-compression-at-near-full-quality-from-the-context-alone.html) |
+| [2026-12-22](2026-12-22.html) | [Aligning Parallel Literary Texts: Construction and Evaluation of a Marathi--English Corpus](../papers/aligning-parallel-literary-texts-construction-and-evaluation-of-a-marathi-english-corpus.html) |
+| [2026-12-22](2026-12-22.html) | [Lifted Goal-Directed Causal Reasoning over Relational Models](../papers/lifted-goal-directed-causal-reasoning-over-relational-models.html) |
+| [2026-12-22](2026-12-22.html) | [What In-Context Reinforcement Learners Infer About Unseen Tasks](../papers/what-in-context-reinforcement-learners-infer-about-unseen-tasks.html) |
+| [2026-12-22](2026-12-22.html) | [The Behavioral Fingerprint: A Meta Universal Approximation Theorem](../papers/the-behavioral-fingerprint-a-meta-universal-approximation-theorem.html) |
 | [2026-12-20](2026-12-20.html) | [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](../papers/duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-speech-models.html) |
 | [2026-12-20](2026-12-20.html) | [The BESSER method: a Low-Code Workflow for Reliable Agentic Development](../papers/the-besser-method-a-low-code-workflow-for-reliable-agentic-development.html) |
 | [2026-12-20](2026-12-20.html) | [Hybrid Analytic Differentiability for Physics Simulation](../papers/hybrid-analytic-differentiability-for-physics-simulation.html) |
