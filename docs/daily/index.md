@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-23](2026-12-23.html) | [Is Optimal Status Enough? Incremental Polyhedral Diagnostics for Optimization Modeling with LLMs](../papers/is-optimal-status-enough-incremental-polyhedral-diagnostics-for-optimization-modeling-with-llms.html) |
+| [2026-12-23](2026-12-23.html) | [Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent](../papers/skydive-neo-an-open-source-native-full-duplex-voice-computer-use-agent.html) |
+| [2026-12-23](2026-12-23.html) | [Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](../papers/benchmarking-multi-teacher-on-policy-distillation-for-practical-capability-consolidation.html) |
+| [2026-12-23](2026-12-23.html) | [ROOT: Trajectory-Guided RTL Optimization via Imitation Learning from Synthesis-Selected Rewriting](../papers/root-trajectory-guided-rtl-optimization-via-imitation-learning-from-synthesis-selected-rewriting.html) |
+| [2026-12-23](2026-12-23.html) | [Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus](../papers/flattened-or-caricatured-grounding-llm-social-simulators-in-cross-event-behavioral-habitus.html) |
 | [2026-12-22](2026-12-22.html) | [RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone](../papers/rapid-extreme-kv-cache-compression-at-near-full-quality-from-the-context-alone.html) |
 | [2026-12-22](2026-12-22.html) | [Aligning Parallel Literary Texts: Construction and Evaluation of a Marathi--English Corpus](../papers/aligning-parallel-literary-texts-construction-and-evaluation-of-a-marathi-english-corpus.html) |
 | [2026-12-22](2026-12-22.html) | [Lifted Goal-Directed Causal Reasoning over Relational Models](../papers/lifted-goal-directed-causal-reasoning-over-relational-models.html) |
