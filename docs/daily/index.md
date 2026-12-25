@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-25](2026-12-25.html) | [Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices](../papers/probe-predict-plan-hardware-aware-test-time-scaling-on-personal-devices.html) |
+| [2026-12-25](2026-12-25.html) | [TorchSpec: A Framework for Disaggregated Speculative Decode Training](../papers/torchspec-a-framework-for-disaggregated-speculative-decode-training.html) |
+| [2026-12-25](2026-12-25.html) | [Code-Site Threat Obligations: Telling Coding Agents What Is Hostile Where They Write](../papers/code-site-threat-obligations-telling-coding-agents-what-is-hostile-where-they-write.html) |
+| [2026-12-25](2026-12-25.html) | [Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory](../papers/lambda-meta-genesis-a-self-programming-agent-framework-with-scoped-procedural-memory.html) |
+| [2026-12-25](2026-12-25.html) | [A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution](../papers/a4-tree-based-adaptive-action-anticipation-and-allocation-for-llm-agent-evolution.html) |
 | [2026-12-24](2026-12-24.html) | [Interrogate, Then Read: Selective Observation Access for LLM Agents](../papers/interrogate-then-read-selective-observation-access-for-llm-agents.html) |
 | [2026-12-24](2026-12-24.html) | [Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering](../papers/raster-200k-exposing-and-bridging-the-modality-gap-in-visually-rendered-question-answering.html) |
 | [2026-12-24](2026-12-24.html) | [Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models](../papers/pruning-awakens-the-jailbreak-training-free-pruning-activated-backdoors-in-safety-aligned-language-models.html) |

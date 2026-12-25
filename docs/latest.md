@@ -1,4 +1,4 @@
-# 2026-12-24 arXiv AI 논문
+# 2026-12-25 arXiv AI 논문
 
 > 오늘 새로 선별된 논문 목록이다. 제목을 누르면 상세 요약 페이지로 이동한다.
 
@@ -6,8 +6,8 @@
 
 ## 오늘의 목록
 
-- [Interrogate, Then Read: Selective Observation Access for LLM Agents](papers/interrogate-then-read-selective-observation-access-for-llm-agents.html)
-- [Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering](papers/raster-200k-exposing-and-bridging-the-modality-gap-in-visually-rendered-question-answering.html)
-- [Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models](papers/pruning-awakens-the-jailbreak-training-free-pruning-activated-backdoors-in-safety-aligned-language-models.html)
-- [OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures](papers/openproblembench-counterexample-benchmarking-llms-on-constructing-refutations-for-frontier-mathematical-conjectures.html)
-- [CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration](papers/comate-consolidating-memory-across-trajectories-for-long-horizon-interactive-exploration.html)
+- [Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices](papers/probe-predict-plan-hardware-aware-test-time-scaling-on-personal-devices.html)
+- [TorchSpec: A Framework for Disaggregated Speculative Decode Training](papers/torchspec-a-framework-for-disaggregated-speculative-decode-training.html)
+- [Code-Site Threat Obligations: Telling Coding Agents What Is Hostile Where They Write](papers/code-site-threat-obligations-telling-coding-agents-what-is-hostile-where-they-write.html)
+- [Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory](papers/lambda-meta-genesis-a-self-programming-agent-framework-with-scoped-procedural-memory.html)
+- [A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution](papers/a4-tree-based-adaptive-action-anticipation-and-allocation-for-llm-agent-evolution.html)
