@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-26](2026-12-26.html) | [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](../papers/rsi-galaxy-evolve-scale-and-internalize-harness-for-general-agents.html) |
+| [2026-12-26](2026-12-26.html) | [RSIBench: Can AI Agents Improve Their Own Harnesses?](../papers/rsibench-can-ai-agents-improve-their-own-harnesses.html) |
+| [2026-12-26](2026-12-26.html) | [MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](../papers/mo-gepa-pareto-aware-multi-objective-search-in-reflective-text-evolution.html) |
+| [2026-12-26](2026-12-26.html) | [DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](../papers/demencare-caregiver-centric-metrics-and-pilot-evaluation-for-informal-dementia-caregiver-support.html) |
+| [2026-12-26](2026-12-26.html) | [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](../papers/cadflow-evaluating-multimodal-agents-on-productivity-tasks-via-professional-cad-workflows.html) |
 | [2026-12-25](2026-12-25.html) | [Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices](../papers/probe-predict-plan-hardware-aware-test-time-scaling-on-personal-devices.html) |
 | [2026-12-25](2026-12-25.html) | [TorchSpec: A Framework for Disaggregated Speculative Decode Training](../papers/torchspec-a-framework-for-disaggregated-speculative-decode-training.html) |
 | [2026-12-25](2026-12-25.html) | [Code-Site Threat Obligations: Telling Coding Agents What Is Hostile Where They Write](../papers/code-site-threat-obligations-telling-coding-agents-what-is-hostile-where-they-write.html) |

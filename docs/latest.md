@@ -1,4 +1,4 @@
-# 2026-12-25 arXiv AI 논문
+# 2026-12-26 arXiv AI 논문
 
 > 오늘 새로 선별된 논문 목록이다. 제목을 누르면 상세 요약 페이지로 이동한다.
 
@@ -6,8 +6,8 @@
 
 ## 오늘의 목록
 
-- [Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices](papers/probe-predict-plan-hardware-aware-test-time-scaling-on-personal-devices.html)
-- [TorchSpec: A Framework for Disaggregated Speculative Decode Training](papers/torchspec-a-framework-for-disaggregated-speculative-decode-training.html)
-- [Code-Site Threat Obligations: Telling Coding Agents What Is Hostile Where They Write](papers/code-site-threat-obligations-telling-coding-agents-what-is-hostile-where-they-write.html)
-- [Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory](papers/lambda-meta-genesis-a-self-programming-agent-framework-with-scoped-procedural-memory.html)
-- [A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution](papers/a4-tree-based-adaptive-action-anticipation-and-allocation-for-llm-agent-evolution.html)
+- [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](papers/rsi-galaxy-evolve-scale-and-internalize-harness-for-general-agents.html)
+- [RSIBench: Can AI Agents Improve Their Own Harnesses?](papers/rsibench-can-ai-agents-improve-their-own-harnesses.html)
+- [MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](papers/mo-gepa-pareto-aware-multi-objective-search-in-reflective-text-evolution.html)
+- [DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](papers/demencare-caregiver-centric-metrics-and-pilot-evaluation-for-informal-dementia-caregiver-support.html)
+- [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](papers/cadflow-evaluating-multimodal-agents-on-productivity-tasks-via-professional-cad-workflows.html)
