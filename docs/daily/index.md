@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-27](2026-12-27.html) | [Auditing LLM-as-a-Judge Biases in Decision Models](../papers/auditing-llm-as-a-judge-biases-in-decision-models.html) |
+| [2026-12-27](2026-12-27.html) | [NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](../papers/numericbridge-mitigating-numerical-discrepancies-in-existing-gpu-and-npu-stacks-at-scale.html) |
+| [2026-12-27](2026-12-27.html) | [Disease Foundation](../papers/disease-foundation.html) |
+| [2026-12-27](2026-12-27.html) | [When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State](../papers/when-can-a-disconnected-agent-act-budgeted-policy-leases-and-safe-abstention-under-stale-state.html) |
+| [2026-12-27](2026-12-27.html) | [MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions](../papers/murdokubench-interactive-multimodal-reasoning-with-verifiable-solutions.html) |
 | [2026-12-26](2026-12-26.html) | [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](../papers/rsi-galaxy-evolve-scale-and-internalize-harness-for-general-agents.html) |
 | [2026-12-26](2026-12-26.html) | [RSIBench: Can AI Agents Improve Their Own Harnesses?](../papers/rsibench-can-ai-agents-improve-their-own-harnesses.html) |
 | [2026-12-26](2026-12-26.html) | [MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](../papers/mo-gepa-pareto-aware-multi-objective-search-in-reflective-text-evolution.html) |
