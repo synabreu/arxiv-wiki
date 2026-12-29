@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-29](2026-12-29.html) | [Do News-Derived Sentiment Signals Improve Bitcoin Price Forecasting? Evidence from Large Language Models](../papers/do-news-derived-sentiment-signals-improve-bitcoin-price-forecasting-evidence-from-large-language-models.html) |
+| [2026-12-29](2026-12-29.html) | [AdMuse Playable: An Agent for Automated Interactive Ad Production](../papers/admuse-playable-an-agent-for-automated-interactive-ad-production.html) |
+| [2026-12-29](2026-12-29.html) | [The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks](../papers/the-intelligence-control-plane-optimizing-intelligence-per-joule-and-per-dollar-for-agentic-tasks.html) |
+| [2026-12-29](2026-12-29.html) | [Convention Consistency Matters: Reliable Answer Selection in Financial Document Question Answering](../papers/convention-consistency-matters-reliable-answer-selection-in-financial-document-question-answering.html) |
+| [2026-12-29](2026-12-29.html) | [Understanding and Improving LLM Reasoning Reliability in Multimodal Geometry Proofs](../papers/understanding-and-improving-llm-reasoning-reliability-in-multimodal-geometry-proofs.html) |
 | [2026-12-27](2026-12-27.html) | [Auditing LLM-as-a-Judge Biases in Decision Models](../papers/auditing-llm-as-a-judge-biases-in-decision-models.html) |
 | [2026-12-27](2026-12-27.html) | [NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](../papers/numericbridge-mitigating-numerical-discrepancies-in-existing-gpu-and-npu-stacks-at-scale.html) |
 | [2026-12-27](2026-12-27.html) | [Disease Foundation](../papers/disease-foundation.html) |
