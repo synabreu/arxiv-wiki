@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-30](2026-12-30.html) | [Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting](../papers/concentration-beyond-low-price-opportunities-evidence-and-mitigation-of-llm-agent-induced-ev-charging-co-starting.html) |
+| [2026-12-30](2026-12-30.html) | [SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](../papers/spof-bench-matched-budget-evaluation-of-multi-hop-fourth-party-risk-across-llm-agents-and-system-1-decision-models.html) |
+| [2026-12-30](2026-12-30.html) | [Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models](../papers/where-should-capacity-go-rethinking-channel-pruning-in-mixture-of-experts-language-models.html) |
+| [2026-12-30](2026-12-30.html) | [Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation](../papers/token-efficient-reasoning-in-large-language-models-understanding-methods-and-evaluation.html) |
+| [2026-12-30](2026-12-30.html) | [RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps](../papers/relayspec-adapting-frozen-speculative-drafters-with-linear-maps.html) |
 | [2026-12-29](2026-12-29.html) | [Do News-Derived Sentiment Signals Improve Bitcoin Price Forecasting? Evidence from Large Language Models](../papers/do-news-derived-sentiment-signals-improve-bitcoin-price-forecasting-evidence-from-large-language-models.html) |
 | [2026-12-29](2026-12-29.html) | [AdMuse Playable: An Agent for Automated Interactive Ad Production](../papers/admuse-playable-an-agent-for-automated-interactive-ad-production.html) |
 | [2026-12-29](2026-12-29.html) | [The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks](../papers/the-intelligence-control-plane-optimizing-intelligence-per-joule-and-per-dollar-for-agentic-tasks.html) |
