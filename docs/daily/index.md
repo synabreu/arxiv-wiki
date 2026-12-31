@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2026-12-31](2026-12-31.html) | [Teaching Video Agents When and Where to Look with Counterfactual Information Gain](../papers/teaching-video-agents-when-and-where-to-look-with-counterfactual-information-gain.html) |
+| [2026-12-31](2026-12-31.html) | [What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET](../papers/what-should-llm-agents-learn-from-their-peers-selective-experience-transfer-with-fleet.html) |
+| [2026-12-31](2026-12-31.html) | [CodeDrive: An Agentic Code World Model for Autonomous Driving](../papers/codedrive-an-agentic-code-world-model-for-autonomous-driving.html) |
+| [2026-12-31](2026-12-31.html) | [Infographics as a Visual Language: Learning through Context and Reconstruction](../papers/infographics-as-a-visual-language-learning-through-context-and-reconstruction.html) |
+| [2026-12-31](2026-12-31.html) | [TraCo: Trajectory Compilation for Recognizing Emerging Information Needs in LLM Agents](../papers/traco-trajectory-compilation-for-recognizing-emerging-information-needs-in-llm-agents.html) |
 | [2026-12-30](2026-12-30.html) | [Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting](../papers/concentration-beyond-low-price-opportunities-evidence-and-mitigation-of-llm-agent-induced-ev-charging-co-starting.html) |
 | [2026-12-30](2026-12-30.html) | [SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](../papers/spof-bench-matched-budget-evaluation-of-multi-hop-fourth-party-risk-across-llm-agents-and-system-1-decision-models.html) |
 | [2026-12-30](2026-12-30.html) | [Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models](../papers/where-should-capacity-go-rethinking-channel-pruning-in-mixture-of-experts-language-models.html) |
