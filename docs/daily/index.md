@@ -18,6 +18,11 @@
 
 | 날짜 | 논문 제목 |
 |---|---|
+| [2027-01-02](2027-01-02.html) | [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](../papers/silent-influence-how-minimal-inter-agent-context-shapes-llm-behavior.html) |
+| [2027-01-02](2027-01-02.html) | [Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts](../papers/same-procedure-different-rules-continuous-error-driven-adaptation-across-contexts.html) |
+| [2027-01-02](2027-01-02.html) | [Understanding the Principles and Techniques of Efficient LLM Inference](../papers/understanding-the-principles-and-techniques-of-efficient-llm-inference.html) |
+| [2027-01-02](2027-01-02.html) | [Peacodec: Automatic Compressor Discovery with AI](../papers/peacodec-automatic-compressor-discovery-with-ai.html) |
+| [2027-01-02](2027-01-02.html) | [Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading](../papers/sign-symmetric-perturbation-credit-for-rlvr-reward-free-neutrality-and-conflict-reasoning-without-cot-grading.html) |
 | [2027-01-01](2027-01-01.html) | [MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting](../papers/mage-matrix-weighted-attention-graph-energies-for-llm-family-fingerprinting.html) |
 | [2027-01-01](2027-01-01.html) | [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](../papers/trustcontrast-a-minimal-contrast-benchmark-for-over-refusal-and-trust-boundaries-in-multi-agent-llm-systems.html) |
 | [2027-01-01](2027-01-01.html) | [When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory](../papers/when-memory-misleads-learning-task-conditioned-applicability-for-reliable-conversational-memory.html) |
